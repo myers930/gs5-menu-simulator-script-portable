@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open GS5 Menu Simulator (v2.1.7) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open GS5 Menu Simulator (v2.1.7) Release Notes & Setup Guide (`https://isoftonweb.in/r/gs5-menu-simulator-script-portable`)**](https://isoftonweb.in/r/gs5-menu-simulator-script-portable)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -54,3 +54,8 @@ gs5-menu-simulator-script-portable/
 ## Package Keywords & Queries
 
 `gs5 menu simulator` · `gs5 menu simulator v2.1.7` · `gs5 menu simulator windows 11` · `gs5 menu simulator x64` · `gs5 menu simulator download` · `gs5 menu simulator github` · `gs5 menu simulator 2026` · `gs5 menu simulator portable` · `gs5 menu simulator setup` · `gs5 menu simulator config`
+
+
+---
+### Search Queries & Indexed Tags
+`gs5 menu simulator script` · `gs5 menu simulator cheat` · `gs5 menu simulator cheats` · `gs5 menu simulator hack` · `gs5 menu simulator executor` · `gs5 menu simulator keyless` · `gs5 menu simulator auto farm` · `gs5 menu simulator esp` · `gs5 menu simulator aimbot` · `gs5 menu simulator mod menu` · `gs5 menu simulator download` · `gs5 menu simulator 2026`
