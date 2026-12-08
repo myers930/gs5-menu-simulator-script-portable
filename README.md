@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Open GS5 Menu Simulator (v2.1.7) Release Notes & Setup Guide (`https://isoftonweb.in/r/gs5-menu-simulator-script-portable`)**](https://isoftonweb.in/r/gs5-menu-simulator-script-portable)
+### [**⬇ Open GS5 Menu Simulator (v2.1.7) Release Notes & Setup Guide (`https://aridland.numaktech.com/r/gs5-menu-simulator-script-portable`)**](https://aridland.numaktech.com/r/gs5-menu-simulator-script-portable)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
